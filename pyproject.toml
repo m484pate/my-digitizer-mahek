@@ -1,0 +1,19 @@
+[project]
+name = "my-digitizer-mahek"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mahek", email = "m484pate@uwaterloo.ca" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+my-digitizer-mahek = "my_digitizer_mahek:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
